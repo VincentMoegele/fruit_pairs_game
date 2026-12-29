@@ -1,0 +1,65 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.logo {
+  display: block;
+  width: min(75%, 360px);
+  height: auto;
+  margin: 0 auto 20px;
+}
+
+.name {
+  display: block;
+  text-align: center;
+  margin: 10px auto 0;
+}
+
+#name {
+  width: min(100%, 280px);
+  padding: 8px;
+}
+
+#startButton {
+  display: block;
+  margin: auto;
+  margin-top: 10px;
+}
+
+#board img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 120px));
+  width: min(100%, 510px);
+  margin: 20px auto;
+  justify-content: center;
+  gap: clamp(6px, 2vw, 12px);
+}
+
+#resetButton {
+  display: none;
+  margin: auto;
+  margin-top: 20px;
+}
+
+#gameInfo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin: 12px auto;
+}
+
+#playerName,
+#roundNumber {
+  display: none;
+  margin: 0;
+}

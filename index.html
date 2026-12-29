@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <img src="./img/schriftzug.jpg" alt="Memory Logo" class="logo" />
+    <label for="name" class="name" id="label">Enter your name:</label>
+    <input type="text" id="name" name="name" class="name" />
+    <button
+      type="button"
+      id="startButton"
+      class="start-button"
+      onclick="renderBoard()"
+    >
+      Start Game
+    </button>
+    <div id="gameInfo">
+      <label id="playerName"></label>
+      <label id="roundNumber"></label>
+    </div>
+    <div id="board"></div>
+    <button type="button" id="resetButton" onclick="reset()">
+      Back to start
+    </button>
+  </body>
+</html>
