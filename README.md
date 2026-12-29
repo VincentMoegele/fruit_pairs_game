@@ -2,6 +2,10 @@
 
 Ein einfaches Memory-Spiel mit sechs Fruchtpaaren. Gib einen Namen ein und starte das Spiel. Decke jeweils zwei Karten auf: gefundene Paare bleiben offen, nicht passende Karten drehen sich nach einer Sekunde zurück. Der Rundenzähler zählt die Versuche, jeweils bestehend aus zwei aufgedeckten Karten. Mit „Back to start“ kannst du neu beginnen.
 
+## Spielen
+
+[Memory-Spiel auf GitHub Pages öffnen](https://vincentmoegele.github.io/fruit_pairs_game/)
+
 ## Aufbau
 
 - `index.html` enthält die Spielfläche, Eingabefeld und Bedienelemente.
